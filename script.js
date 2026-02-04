@@ -31,7 +31,6 @@ function renderCountries(data) {
                 <p><b>Population: </b>${country.population.toLocaleString('en-IN')}</p>
                 <p><b>Region: </b>${country.region}</p>
                 <p><b>Capital: </b>${country.capital?.[0]}</p>
-                <p><b>Currencies: </b>${country.currencies}</p>
             </div>
     `
             countriesContainer.append(countryCard)
